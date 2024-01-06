@@ -11,3 +11,7 @@ Goats have access to a limited set of stamina-based Talents.
 ### Suggested Gameplay
 
 Goats play very similar to the default Human. The only differences are advantages in most cases. As with all quadrupeds, keep one inventory slot clear to take advantage of the speed boost. Only equip a shield in the offhand when it's necessary, and if you need food, take full advantage of the ability to eat in-world blocks by seeking out the nearest flowers, tall grass, or tree leaves if better food is not available nearby.
+
+### Notes and Lore Niblets
+
+Goats have always been a part of Equestria, but are not often considered among Equestrians, for various reasons.
