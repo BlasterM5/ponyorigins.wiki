@@ -12,7 +12,7 @@ Kirin have access to the same pony Talents as Unicorns.
 
 Kirin, being half-dragon, take 25 percent less non-armor-piercing damage, and are completely fireproof.
 
-Unique to Kirin is the [[Nirik]] ability, a terrifying, burning form activated by a Kirin's rage. Rage builds up as damage is taken, an when activated, or when it reaches its limit, the Kirin lights on fire, lights the ground on fire every 2 seconds, lights on fire what it punches, and throws fireballs when attacking unarmed. The effect remains until all the Rage is gone, or the Nirik jumps in water.
+Unique to Kirin is the [[Nirik]] ability, a terrifying, burning form activated by a Kirin's rage. Rage builds up as damage is taken, and when activated, or when it reaches its limit, the Kirin lights on fire, lights the ground on fire every 2 seconds, lights on fire what it punches, and throws fireballs when attacking unarmed. The effect remains until all the Rage is gone, or the Nirik jumps in water.
 
 ### Suggested Gameplay
 
