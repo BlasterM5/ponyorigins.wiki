@@ -4,6 +4,8 @@ Pony Origins
 
 [[Talents]]
 
-[[Abilities]]
+[[Attributes]]
+
+[[Diets]]
 
 [[Strategies]]
