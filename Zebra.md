@@ -12,7 +12,7 @@ Unique to Zebras, they trade Flora for [[Dust User]], which allows them to blow 
 
 Zebras have access to the pony set of energy-based Talents.
 
-### Suggested Gameplay
+### Gameplay Strategy
 
 Zebras are easy to start with, and play similar to vanilla. As with all quadrupeds, keep one inventory slot clear to take advantage of the speed boost. Only equip a shield in the offhand when it's necessary, and if you haven't found / can't grow food yet, take full advantage of the ability to eat in-world blocks by seeking out the nearest flowers, tall grass, or tree leaves.
 
