@@ -1,0 +1,1 @@
+This talent negates the 25 percent increase in stamina exhaustion rate all quadrupeds have, bringing it back to nominal.
