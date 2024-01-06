@@ -8,10 +8,10 @@ Minotaur have the unique ability to perform a windup [[Punch]], punching hard en
 
 Minotaur can choose from a limited pool of stamina Talents.
 
-### Gameplay Strategies
+### Gameplay Strategy
 
 Minotaur play very much like vanilla, with the limitation of diet the only real outstanding issue. This is fixed by starting a farm early, and resisting the urge to go punching things until food production is up.
 
-### Notes and Lore Tidbits
+### Notes and Lore Niblets
 
 Little is known about where Minotaur come from, or their culture. Sometimes they are seen among Equestria's populace, and often Goats will accompany them, suggesting a familiarity or an alliance between the two races. What is known is that Minotaur are strong, and love to show it.
