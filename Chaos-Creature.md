@@ -1,0 +1,3 @@
+Chaos Creatures do not conform to standards - they set their own.
+
+To become Chaos, you must achieve Minecraft's hardest advancement. Perhaps the Chaos of the deed will attract attention of one that can help you...
