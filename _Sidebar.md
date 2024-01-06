@@ -2,8 +2,8 @@ Pony Origins
 
 [[Races]]
 
-Talents
+[[Talents]]
 
-Abilities
+[[Abilities]]
 
-Strategies
+[[Strategies]]
