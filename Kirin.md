@@ -14,7 +14,7 @@ Kirin, being half-dragon, take 25 percent less non-armor-piercing damage, and ar
 
 Unique to Kirin is the [[Nirik]] ability, a terrifying, burning form activated by a Kirin's rage. Rage builds up as damage is taken, and when activated, or when it reaches its limit, the Kirin lights on fire, lights the ground on fire every 2 seconds, lights on fire what it punches, and throws fireballs when attacking unarmed. The effect remains until all the Rage is gone, or the Nirik jumps in water.
 
-### Suggested Gameplay
+### Gameplay Strategy
 
 Kirin need energy to use their Talents. Energy is converted from food, so getting a farm going early is essential for survival. Conserve the use of your Talents until you have a sustainable food source. If you haven't found / can't grow food yet, take full advantage of the ability to eat in-world blocks by seeking out the nearest flowers, tall grass, or tree leaves. In addition, the extra reach includes attacking with weapons, so be sure to practice hitting from a further than normal melee range. Most importantly, do not build structures out of wood. It will burn down at some point.
 
