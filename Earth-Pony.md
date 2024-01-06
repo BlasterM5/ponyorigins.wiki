@@ -18,4 +18,4 @@ Earth Ponies are easy to start out with. As soon as you are able, plant some see
 
 ### Notes and Lore Niblets
 
-Earth Ponies are the backbone of Equestrian society, and are criminally underappreciated. Their strength and ability to grow everything with unparalleled speed and efficiency makes them the most common pony to see on the farms and performing hard labor. However, just because they don't have a horn or wings, they are often considered a "lower caste". But without Earth Ponies to grow food in the naturally harsh, arid land of Equestria, the other two pony tribes would have starved and died out long ago.
+Earth Ponies are the backbone of Equestrian society, and are criminally underappreciated. Their strength, hardiness, and ability to grow everything with unparalleled speed and efficiency makes them the most common pony to see on the farms and performing hard labor. However, just because they don't have a horn or wings, they are often considered a "lower caste". But without Earth Ponies to grow food in the naturally harsh, arid land of Equestria, the other two pony tribes would have starved and died out long ago.
