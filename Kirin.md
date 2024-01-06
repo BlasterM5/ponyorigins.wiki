@@ -20,4 +20,4 @@ Unicorns need energy to use their Talents. Energy is converted from food, so get
 
 ### Notes and Lore Niblets
 
-Kirin reside on another continent entirely, near where the Dragons live. As a half unicorn, Kirins have a wide range of abilities. As a half dragon, Kirins have great survivability, especially in the Nether. However, Kirin are known for being very connected to nature, as they paradoxically build all their structures out of forest lumber. 
+Kirin reside on another continent entirely, near where the Dragons live. When ponies first encountered the Kirin, they were silent, emotionless. It was soon discovered that there wasn't a language barrier, but that the silence was self-inflicted, in order to prevent the destruction of the village. The matter was resolved, the Kirin were cured of their silence, and since then, they have opened up to exploring the world beyond their borders. Kirin do not consider their Nirik form that of evil, but rather, it is a part of their being, like two sides of the same coin.
