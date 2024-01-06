@@ -44,6 +44,10 @@ These talents are active abilities, activated by the hold and release of the app
 
 [[Shock Ray]]
 
+[[Shooting Star]]
+
+[[Solis Irae]]
+
 [[Tamer]]
 
 [[Teleport]]
@@ -51,3 +55,23 @@ These talents are active abilities, activated by the hold and release of the app
 [[Thunder]]
 
 [[Web Shot]]
+
+## Natural Talents
+
+These talents are built into specific races. Natural talents often overlap in functionality with Active Talents, but perform better.
+
+[[Dust User]]
+
+[[Flamethrower]]
+
+[[Flight]]
+
+[[Flora]]
+
+[[Nirik]]
+
+[[Shadow Walk]]
+
+[[Strong Arms]]
+
+[[YAK SMASH]]
