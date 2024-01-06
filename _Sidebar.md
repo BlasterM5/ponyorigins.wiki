@@ -1,4 +1,4 @@
-Pony Origins
+[[Pony Origins]]
 
 [[Races]]
 
