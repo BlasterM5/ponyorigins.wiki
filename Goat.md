@@ -1,5 +1,13 @@
 Goats are a versatile race in Pony Origins - they can eat almost anything that resembles food without getting sick.
 
-Goats are a quadrupedal creature, meaning they move faster than the default player when both main and offhand are empty, move the same speed when holding an item in either main or offhand, but move slower when both main and offhand are holding items. Quadrupeds use 25 percent more stamina than the default player, but can always choose to take a Talent that negates this.
+Goats are a quadrupedal creature, meaning they move faster than the default player when both main and offhand are empty, move the same speed when holding an item in either main or offhand, but move slower when both main and offhand are holding items. They can also be ridden by other players.
+
+Quadrupeds use 25 percent more stamina than the default player, but can always choose to take the [[Runner]] Talent, which negates this.
+
+As Goats are hooved, they gain extra knockback when melee attacking unarmed and barefoot.
 
 Goats have access to a limited set of stamina-based Talents.
+
+### Suggested Gameplay
+
+Goats play very similar to the default Human. The only differences are advantages in most cases. As with all quadrupeds, keep one inventory slot clear to take advantage of the speed boost. Only equip a shield in the offhand when it's necessary, and if you need food, take full advantage of the ability to eat in-world blocks by seeking out the nearest flowers, tall grass, or tree leaves if better food is not available nearby.
