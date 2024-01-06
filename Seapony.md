@@ -12,7 +12,7 @@ Unique to Seaponies, they have [[Waterborn]], which grants the above traits, and
 
 Seaponies have access to the pony set of Talents.
 
-### Suggested Gameplay
+### Gameplay Strategy
 
 Seaponies are an advanced race to play as - by starting in the ocean, you will have to seek out land or a shipwreck to find wood and begin building your starting shelter. Because your diet requires seafood, it is important to start a kelp farm and hunt down fish, as fish provides additional hunger, and non-seafood will provide less satisfaction. Use water to your advantage, as your swimming speed allows for very fast travel up rivers and across seas, and lets you explore underwater caverns with ease.
 
