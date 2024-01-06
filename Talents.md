@@ -1,0 +1,53 @@
+After selecting your race, you have a choice of Talents specific to what you have chosen.
+
+## Passive Talents
+
+These talents are always active, providing a buff to specific attributes in exchange for stamina or energy when activated. Most races can choose these talents.
+
+[[Amicus Omnium]]
+
+[[Conceptual]]
+
+[[Defender]]
+
+[[Miner]]
+
+[[Ranger]]
+
+[[Runner]]
+
+[[Waterborn]]
+
+## Active Talents
+
+These talents are active abilities, activated by the hold and release of the appropriate button. Different races support different talents.
+
+[[Barrier]]
+
+[[Blank Flank]]
+
+[[Celestia Custodio]]
+
+[[Fireball]]
+
+[[Firecracker]]
+
+[[Flamethrower]]
+
+[[Flora]]
+
+[[Frost Beam]]
+
+[[Kinetic Burst]]
+
+[[Manespace]]
+
+[[Shock Ray]]
+
+[[Tamer]]
+
+[[Teleport]]
+
+[[Thunder]]
+
+[[Web Shot]]
