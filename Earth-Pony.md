@@ -8,6 +8,8 @@ As Earth Ponies are hooved, they gain extra knockback when melee attacking unarm
 
 Earth Ponies are very sturdy, naturally sitting at 12 hearts of health.
 
+Unique to Earth Ponies is a more powerful version of [[Flora]], which consumes half the energy per use than the universal version.
+
 Earth Ponies have access to the pony set of energy-based Talents.
 
 Suggested Gameplay
