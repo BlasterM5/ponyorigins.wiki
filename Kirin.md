@@ -16,7 +16,7 @@ Unique to Kirin is the [[Nirik]] ability, a terrifying, burning form activated b
 
 ### Suggested Gameplay
 
-Unicorns need energy to use their Talents. Energy is converted from food, so getting a farm going early is essential for survival. Conserve the use of your Talents until you have a sustainable food source. If you haven't found / can't grow food yet, take full advantage of the ability to eat in-world blocks by seeking out the nearest flowers, tall grass, or tree leaves. In addition, the extra reach includes attacking with weapons, so be sure to practice hitting from a further than normal melee range. Most importantly, do not build structures out of wood. It will burn down at some point.
+Kirin need energy to use their Talents. Energy is converted from food, so getting a farm going early is essential for survival. Conserve the use of your Talents until you have a sustainable food source. If you haven't found / can't grow food yet, take full advantage of the ability to eat in-world blocks by seeking out the nearest flowers, tall grass, or tree leaves. In addition, the extra reach includes attacking with weapons, so be sure to practice hitting from a further than normal melee range. Most importantly, do not build structures out of wood. It will burn down at some point.
 
 ### Notes and Lore Niblets
 
