@@ -6,7 +6,7 @@ Abyssinians trade bulk for flexibility, and thus start with 9 hearts.
 
 Abyssinians are able to land from any height without harm, can leap further when sprinting, and their appearance scares away creepers.
 
-AByssinians also have [[Night Vision]], making hunting and mining activities easier.
+Abyssinians also have [[Night Vision]], making hunting and mining activities easier.
 
 ### Gameplay Strategies
 
