@@ -1,6 +1,6 @@
 Pony Origins
 
-Races
+[[Races]]
 
 Talents
 
