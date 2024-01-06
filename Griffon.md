@@ -12,7 +12,7 @@ The catlike appearance of the Griffon scares creepers, and they will avoid an en
 
 Griffons can select from a limited pool of stamina Talents.
 
-### Suggested Gameplay
+### Gameplay Strategy
 
 Griffons function well in open areas, due to how flight works. Use it to scout out the area for everything you need, prioritizing an area that allows you to build a ranch for food. In addition, practice flying up out of danger, and being mindful to have a clear upward path to escape danger with. Avoid building single block-wide hallways, entrances, and low ceilings, as these will routinely cause you to smack your wings into them and fall at the worst possible times. As with all quadrupeds, keep one inventory slot clear to take advantage of the speed boost. Only equip a shield in the offhand when it's necessary.
 
