@@ -7,6 +7,9 @@ If you impact something, the force of the collision will trigger an explosion tw
 After the impact, should you survive, the following status effects apply:
 
 Nausea, 10 seconds
+
 Slowness 2, 10 seconds
+
 Weakness 2, 20 seconds
+
 Mining Fatigue 2, 20 seconds
