@@ -1,6 +1,6 @@
 Umbrum are an advanced race, but still easy to start with in Pony Origins.
 
-While they aren't ponies at all, Umbrum count as quadrupedals creature, meaning they move faster than the default player. They can also be ridden by other players.
+While they aren't ponies at all, Umbrum count as quadrupedal creatures, meaning they move faster than the default player. They can also be ridden by other players.
 
 Umbrum have [[Telekinesis]], which increases block reach if energy is not 0, and completely eliminates the speed debuff from holding items.
 
