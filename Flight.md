@@ -8,6 +8,8 @@ Depending on the creature, flight will take either Energy or Stamina. Ponies can
 
 Beware, wings are vulnerable, and thus, there are multiple hazards that will cause you to lose flight if you are not careful. Different wing types have different resistances and weaknesses to these environmental hazards.
 
+No Atmosphere: Wings don't provide lift if there's no air to push against.
+
 Wingstrike: In order to fly, you need a half block clearance on either side and above you. Flying too close to a wall or ceiling will cause a wingstrike, which will temporarily knock you out of flight. It is possible, though difficult during a moment of panic, to recover if falling long enough by reactivating flight.
 
 Injury: If your wings become seriously injured (your overall health drops 2 hearts or 3 hearts for Membraneous Wings), you will lose flight.
@@ -20,4 +22,6 @@ Webbed: Cobwebs tangle up wings, making it difficult to spread them and knotting
 
 Burned: Being set on fire will damage your wings, burning off feathers and searing skin. It will take some time to heal from burned wings, before you can fly again. Membraneous wings take twice longer to heal.
 
-Frozen: Wings, by design, are exposed to the elements. Jumping out of freezing water, or standing exposed to a snowstorm, will build up ice on your wings. Feathered wings will not become frozen in a snowstorm, but can freeze if water turns to ice on the wings. Membraneous and Insectoid wings will freeze in a snowstorm if you take no action to prevent it. Once frozen, your wings will no longer work at all, and you will not be able to clear them of hazards. Once you step into a warmer environment (huddle around a heat source, or enter a warmer climate), your wings will start to thaw, but in doing so, you will take 1 (or 2 for Membraneous and Insectoid wings) damage every second from frostbite until your wings completely thaw. If you survive the potential cold death of frostbite, you will be able to fly again. 
+Frozen: Wings, by design, are exposed to the elements. Jumping out of freezing water, or standing exposed to a snowstorm, will build up ice on your wings. Feathered wings will not become frozen in a snowstorm, but can freeze if water turns to ice on the wings. Membraneous and Insectoid wings will freeze in a snowstorm if you take no action to prevent it. Once frozen, your wings will no longer work at all, and you will not be able to clear them of hazards. Once you step into a warmer environment (huddle around a heat source, or enter a warmer climate), your wings will start to thaw, but in doing so, you will take 1 (or 2 for Membraneous and Insectoid wings) damage every second from frostbite until your wings completely thaw. If you survive the potential cold death of frostbite, you will be able to fly again.
+
+If Ad Astra is installed, your wings will be protected from the elements by wearing the spacesuit, but any hazards other than burns and freezing will remain as-is until you take the spacesuit off to clean your wings.
