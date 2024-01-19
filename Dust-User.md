@@ -11,3 +11,5 @@ If the dust is Redstone, the dust will become electrically charged, dealing 2 li
 If the dust is Glowstone, the dust will mark a target, causing them to glow.
 
 If the dust is Bonemeal, the dust will grow the plants it hits.
+
+This ability does not work when wearing an enclosed helmet.
