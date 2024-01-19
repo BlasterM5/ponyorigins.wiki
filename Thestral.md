@@ -16,7 +16,7 @@ Thestrals, being cave dwellers, have the natural ability [[Night Vision]].
 
 ### Gameplay Strategy
 
-Thestrals function well in open areas, due to how flight works. Use it to scout out the area for everything you need, focusing first on securing a source of fruit for food. Look for melons, berry bushes, or oak trees. In addition, practice flying up out of danger, being mindful to have a clear upward path to escape danger with. Avoid building single block-wide hallways, entrances, and low ceilings, as these will routinely cause you to smack your wings into them and fall at the worst possible times. As with all quadrupeds, keep one inventory slot clear to take advantage of the speed boost. Only equip a shield in the offhand when it's necessary. Beware, freezing environments are dangerous, as your wings can freeze over in a snowstorm if you're not flying, and thawing them back out is very damaging.
+Thestrals function well in open areas, due to how flight works. Use it to scout out the area for everything you need, focusing first on securing a source of fruit for food. Look for melons, berry bushes, or oak trees. In addition, practice flying up out of danger, being mindful to have a clear upward path to escape danger with. Avoid building single block-wide hallways, entrances, and low ceilings, as these will routinely cause you to smack your wings into them and fall at the worst possible times. As with all quadrupeds, keep one inventory slot clear to take advantage of the speed boost. Only equip a shield in the offhand when it's necessary. Beware, freezing environments are dangerous, as your wings can freeze over in a snowstorm if you're not flying, and thawing them back out is very painful.
 
 ### Notes and Lore Niblets
 
