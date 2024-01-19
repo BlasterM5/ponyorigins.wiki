@@ -4,7 +4,7 @@ Minotaur are [[Herbivore]]s, able to eat vegetation, but may get sick eating mea
 
 Owing to their massive girth, Minotaur start with 12 hearts.
 
-Minotaur have the unique ability to perform a windup (Punch)[Strong Arms], punching hard enough to break a block or knock an enemy far back for lots of damage.
+Minotaur have the unique ability to perform a windup ((Punch))[[Strong Arms]], punching hard enough to break a block or knock an enemy far back for lots of damage.
 
 Minotaur can choose from a limited pool of stamina Talents.
 
