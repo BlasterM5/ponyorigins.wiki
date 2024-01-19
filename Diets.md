@@ -2,16 +2,16 @@ Each creature has a digestive system designed for the environment they live in.
 
 Omnivore (default)
 
-Goat's Diet
+[[Goat's Diet]]
 
-Herbivore
+[[Herbivore]]
 
-Fructivore
+[[Fructivore]]
 
-Pescavore
+[[Pescavore]]
 
-Carnivore
+[[Carnivore]]
 
-Lithovore
+[[Lithovore]]
 
-Emotivore
+[[Emotivore]]
