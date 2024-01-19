@@ -8,7 +8,7 @@ Quadrupeds use 25 percent more stamina than the default player, but can always c
 
 As Unicorns are hooved, they gain extra knockback when melee attacking unarmed and barefoot.
 
-Unicorns are unique, in that they can choose Two Talents, from the entire roster of pony Talents, which will bind to the appropriate key.
+Unicorns are unique in that they can choose Two Talents from the entire roster of pony Talents, which will bind to the appropriate key.
 
 ### Gameplay Strategy
 
