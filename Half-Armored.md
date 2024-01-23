@@ -1,1 +1,1 @@
-Exclusive to Kirin, as their bodies are half-dragonscale, they take 25 percent less damage from non-armor-piercing hits. Attacks that are blocked will play a different hit sound.
+Exclusive to Kirin, Half Armored provides 25 percent damage reduction, unless the damage is armor-piercing. Attacks that are blocked will have a different hit sound.
