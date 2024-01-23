@@ -1,0 +1,1 @@
+Here will be strategies for gameplay, if you're having difficulty staying alive as a particular race.
