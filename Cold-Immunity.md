@@ -1,0 +1,1 @@
+Currently exclusive to Yaks, this attribute completely negates any freeze damage.
