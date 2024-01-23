@@ -1,0 +1,1 @@
+Common to many smaller flying races, a Light body has only 9 hearts (18) health.
