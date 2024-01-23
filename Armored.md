@@ -1,0 +1,1 @@
+Exclusive to Dragons, Armored provides 50 percent damage reduction, unless the damage is armor-piercing. Attacks that are blocked will have a different hit sound.
