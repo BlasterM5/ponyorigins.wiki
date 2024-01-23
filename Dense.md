@@ -1,0 +1,1 @@
+Currently only found on Alicorns, a Dense body has 11 hearts (22) health.
