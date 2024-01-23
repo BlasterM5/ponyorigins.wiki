@@ -6,7 +6,7 @@ As a [[Quadruped]], Changelings have a 25 percent speed boost on the ground, and
 
 Changelings have [[Night Vision]], which helps in their home environment of dark caves and structures.
 
-Changelings have [[Insectoid Wings]], which are not as capable as other wing types, having only half the flight speed and being vulnerable to every type of flight hazard, especially rain. Fortunately, these wings heal more quickly and are resilient to damage, despite their delicate appearance.
+Changelings have [[Insectoid]] Wings, which are not as capable as other wing types, having only half the flight speed and being vulnerable to every type of flight hazard, especially rain. Fortunately, these wings heal more quickly and are resilient to damage, despite their delicate appearance.
 
 In addition, Changelings are frail creatures, starting with only 8 hearts.
 
