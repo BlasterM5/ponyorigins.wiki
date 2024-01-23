@@ -38,6 +38,4 @@ Each race has natural attributes that change how they interact with the world ar
 
 [[Thaumphatic System]]
 
-[[Strong Arms]]
-
 [[Shadow Strength]]
