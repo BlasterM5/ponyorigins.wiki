@@ -1,0 +1,1 @@
+Exclusive to Kirin, as their bodies are half-dragonscale, they take 25 percent less damage from non-armor-piercing hits. Attacks that are blocked will play a different hit sound.
