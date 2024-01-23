@@ -4,7 +4,7 @@ Dragons are [[Lithovore]]s, a unique type of diet consisting of gemstones. This 
 
 Dragons are quadrupedal, gaining a 25 percent speed boost on the ground as long as no item is held. The speed boost is lost when holding one item, and movement is 25 percent slower when holding two items. Quadrupeds exhaust 25 percent faster, but can take [[Runner]] as a talent to negate this. In addition, Dragons are rideable.
 
-Dragons have [[Membraneous Wings]], which are waterproof, but are more vulnerable to freezing weather, injuries, and take longer to heal.
+Dragons have [[Membraneous]] Wings, which are waterproof, but are more vulnerable to freezing weather, injuries, and take longer to heal.
 
 Dragons are both fireproof and well-armored, taking 50 percent less non-armor-piercing damage when hit.
 
