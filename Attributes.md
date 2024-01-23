@@ -32,10 +32,12 @@ Each race has natural attributes that change how they interact with the world ar
 
 [[Hooves]]
 
+[[Quadruped]]
+
+[[Shadow Strength]]
+
 [[Talons]]
 
 [[Telekinesis]]
 
 [[Thaumphatic System]]
-
-[[Shadow Strength]]
