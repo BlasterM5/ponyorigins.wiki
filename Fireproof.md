@@ -1,0 +1,1 @@
+Currently exclusive to Dragons and Kirin, these creatures are completely immune to fire damage, and are even known to take lava baths.
