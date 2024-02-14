@@ -6,4 +6,4 @@ This ability is completely automatic. To enable wall climbing, the following mus
 2: Nothing is in both main and offhand, or have the Telekinesis ability
 3: Food level at or above 2 shanks
 
-You will climb walls as if they are ladders when you collide with them. This ability takes 0.05 stamina per second.
+You will climb walls as if they are ladders when you collide with them. This ability takes 0.05 stamina per second when wallclimbing.
