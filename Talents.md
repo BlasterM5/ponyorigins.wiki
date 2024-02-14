@@ -58,6 +58,8 @@ These talents are active abilities, activated by the hold and release of the app
 
 [[Web Shot]]
 
+[[Vanish]]
+
 ## Natural Talents
 
 These talents are built into specific races. Natural talents often overlap in functionality with Active Talents, but perform better.
@@ -75,5 +77,7 @@ These talents are built into specific races. Natural talents often overlap in fu
 [[Shadow Walk]]
 
 [[Strong Arms]]
+
+[[Wall Climb]]
 
 [[YAK SMASH]]
