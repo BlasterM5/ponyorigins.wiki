@@ -16,7 +16,7 @@ Changedlings have access to a unique Talent, [[Web Shot]]. A Changedling can eat
 
 ### Gameplay Strategy
 
-Changedlings play similar to other flying races, but have the advantage of using Talents normally only accessible to Unicorns and Kirin. The big difference is no longer having a reliance on feeding on love, which means building up a farm for sustenance is important to plan out early on. The wings may not be very fast, but they can still help escape danger, so keep the area around and above clear of obstacles. Some players have considered Changedlings to be "Alicorn minus one" due to their versatility.
+Changedlings play similar to other flying races, but have the advantage of using Talents normally only accessible to Unicorns and Kirin. The big difference is no longer having a reliance on feeding on love, which means building up a farm for sustenance is important to plan out early on. The wings may not be very fast, but they can still help escape danger, so keep the area around and above clear of obstacles. Use the ability to Wall Climb to deny access to safe areas in your hive. Some players have considered Changedlings to be "Alicorn minus one" due to their versatility.
 
 ### Notes and Lore Niblets
 
