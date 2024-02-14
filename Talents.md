@@ -56,9 +56,9 @@ These talents are active abilities, activated by the hold and release of the app
 
 [[Thunder]]
 
-[[Web Shot]]
-
 [[Vanish]]
+
+[[Web Shot]]
 
 ## Natural Talents
 
