@@ -14,5 +14,5 @@ The Kirin will throw a small fireball when swinging unarmed at the air, at the r
 
 Rage will burn down at a steady rate, cancelling the effect when it reaches 0.
 
-Kirin can not activate Rage (and will quickly lose it over time) if exposed to water.
+Kirin can not activate Rage (and will quickly lose it over time) when standing or submerged in water.
 
