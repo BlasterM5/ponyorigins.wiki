@@ -2,7 +2,7 @@ Available after Ascending to Alicorn, Harmony will offer to protect you.
 
 ⚠️WARNING!⚠️ This is a one-time opportunity! Once you commit to this Talent, you can not choose it again!
 
-Amicus Omnium allows you to freely tame any tameable creature.
+Amicus Omnium allows you to freely tame any tameable creature by pressing the power key.
 
 Harmony will protect you by preventing hostile mobs from attacking you. They will ignore your presence entirely.
 
