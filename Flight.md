@@ -12,7 +12,7 @@ No Atmosphere: Wings don't provide lift if there's no air to push against.
 
 Wingstrike: In order to fly, you need a half block clearance on either side and above you. Flying too close to a wall or ceiling will cause a wingstrike, which will temporarily knock you out of flight. It is possible, though difficult during a moment of panic, to recover if falling long enough by reactivating flight.
 
-Injury: If your wings become seriously injured (your overall health drops below 2 hearts or 3 hearts for Membraneous Wings), you will lose flight.
+Injury: If your wings become seriously injured (your overall health drops below 2 hearts, or 3 hearts for Membraneous Wings), you will lose flight.
 
 Waterlogged: If your wings become too heavy with water, you will lose the ability to fly. This only happens if you are submerged in water too long with feathered wings, or you have Insectoid Wings and are caught out in the rain. Waterproof Wings (feathered) and Membraneous Wings can not get waterlogged.
 
