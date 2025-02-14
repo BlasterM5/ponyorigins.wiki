@@ -1,1 +1,1 @@
-Choose this race if you wish to play as the default Minecraft player. Humans play the same as vanilla.
+Choose this race if you wish to play as the default Minecraft player. There is no change in stats.
