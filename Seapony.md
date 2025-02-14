@@ -8,7 +8,7 @@ As Seaponies on land are hooved, they gain extra knockback when melee attacking 
 
 When in the water, Seaponies can see further, swim faster, and mine quicker, as well as breathe water.
 
-Unique to Seaponies, they have [[Waterborn]], which grants the above traits, and sets their default spawn to the nearest Ocean biome from spawn. They will spawn at the seafloor.
+Unique to Seaponies, they have [[Waterborn]], which grants the above traits.
 
 Seaponies have access to the pony set of Talents.
 
