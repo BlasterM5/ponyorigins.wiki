@@ -1,6 +1,6 @@
 [Pony Origins](Home)
 
-[[Races]]
+[[Species]]
 
 [[Talents]]
 
