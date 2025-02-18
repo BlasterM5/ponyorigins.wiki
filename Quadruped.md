@@ -4,6 +4,8 @@ Movement Speed:
 
                 +20 percent when both mainhand and offhand are empty
 
+                No movement boost and no foreleg movement boost when one item equipped in either hand slot
+
                 -20 percent when both mainhand and offhand have equipped items
 
 Exhustion Rate: +20 percent
