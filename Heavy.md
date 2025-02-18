@@ -1,1 +1,5 @@
-Common among the biggest and strongest ground races, Heavy bodies are very strong, with 12 hearts (24) health.
+weight: 20
+
+Health: 12 Hearts
+
+Extra heavy body, dense with muscle and bone. Typically seen on the strongest ground species.
