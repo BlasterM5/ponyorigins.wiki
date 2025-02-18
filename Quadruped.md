@@ -1,7 +1,9 @@
 Weight: +1-5, depending on Health Type
 
 Movement Speed:
+
                 +20 percent when both mainhand and offhand are empty
+
                 -20 percent when both mainhand and offhand have equipped items
 
 Exhustion Rate: +20 percent
