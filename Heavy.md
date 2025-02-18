@@ -1,4 +1,4 @@
-weight: 20
+Weight: 20
 
 Health: 12 Hearts
 
