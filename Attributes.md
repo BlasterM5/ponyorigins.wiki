@@ -24,7 +24,7 @@ Each race has natural attributes that change how they interact with the world ar
 
 ## Limb Types
 
-# Arm Types
+### Arm Types
 
 [[Canine Paws]]
 
@@ -46,7 +46,7 @@ Each race has natural attributes that change how they interact with the world ar
 
 [[Wings]]
 
-# Foreleg Types
+### Foreleg Types
 
 [[Canine Paws]]
 
@@ -66,7 +66,7 @@ Each race has natural attributes that change how they interact with the world ar
 
 [[Talons]]
 
-# Hindleg Types
+### Hindleg Types
 
 [[Canine Paws]]
 
@@ -86,7 +86,7 @@ Each race has natural attributes that change how they interact with the world ar
 
 [[Talons]]
 
-# Horn Types
+### Horn Types
 
 [[Alicorn]]
 
@@ -106,7 +106,7 @@ Each race has natural attributes that change how they interact with the world ar
 
 [[Unicorn Swept]]
 
-# Wing Types
+### Wing Types
 
 [[Feathered]]
 
