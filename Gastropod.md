@@ -1,4 +1,4 @@
-Weight: +1-5, depending on [[Health Type]]
+Weight: +1-5, depending on Health Type
 
 Movement Speed: -10 percent
 
