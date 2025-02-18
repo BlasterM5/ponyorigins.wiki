@@ -1,0 +1,1 @@
+The standard body type used by Human and some anthropomorphic species. Does not affect any stats.
