@@ -1,1 +1,4 @@
-Exclusive to Changelings, their bodies are light and frail, and thus only have 8 hearts (16) health.
+Weight: 4
+Health: 8 Hearts
+
+Exclusive to Changelings, their bodies are light and frail.
