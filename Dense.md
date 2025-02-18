@@ -1,1 +1,5 @@
-Currently only found on Alicorns, a Dense body has 11 hearts (22) health.
+Weight: 16
+
+Health: 11 Hearts
+
+Currently used by Alicorns, a happy medium between stronger than average and too cumbersome for flight.
