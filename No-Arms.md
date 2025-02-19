@@ -1,1 +1,1 @@
-With no arms at all, the creature can only use one item at a time with their mouth - dual weilding items blocks their use.
+With no arms at all, items can not be used if both the "mainhand" and "offhand" slot have an item equipped.
