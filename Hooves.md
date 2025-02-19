@@ -1,5 +1,13 @@
-Ungulates, the most common series of races in Pony Origins, have this foot type.
+Weight: +6
 
-Hooves have a built-in knockback when attacking unarmed.
+Legs Movement Speed: +5 percent
 
-Hooves have limited traction on smooth surfaces - wearing boots will prevent slipping on wet, smooth surfaces.
+Legs Jump Boost: +33 percent when sprinting or crouching
+
+Arms/Forelegs Adds knockback when attacking unarmed
+
+Ice is more slippery when barefoot
+
+Polished/Wet blocks are slippery when wet and barefoot
+
+The ungulate leg type of equine species, hooves provide the best movement speed, but limited traction.
