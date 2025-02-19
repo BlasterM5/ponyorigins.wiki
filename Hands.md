@@ -1,3 +1,5 @@
 Weight: +4
 
-Human hands, the most dexterous grabbers.
+Leg Movement Speed: -5 percent
+
+Human hands, the most dexterous grabbers. Not made for walking.
