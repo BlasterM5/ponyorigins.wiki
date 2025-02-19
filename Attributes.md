@@ -2,6 +2,8 @@ Each race has natural attributes that change how they interact with the world ar
 
 ## Body Types
 
+Body Type changes drastically the balance of movement speed and stamina.
+
 [[Biped]]
 
 [[Quadruped]]
@@ -11,6 +13,8 @@ Each race has natural attributes that change how they interact with the world ar
 [[Taur]]
 
 ## Health Types
+
+This is the base weight factor and health of every species in Pony Origins.
 
 [[Frail]]
 
@@ -25,6 +29,8 @@ Each race has natural attributes that change how they interact with the world ar
 ## Limb Types
 
 ### Arm Types
+
+Different arm types affect melee damage.
 
 [[Canine Paws]]
 
@@ -48,6 +54,8 @@ Each race has natural attributes that change how they interact with the world ar
 
 ### Foreleg Types
 
+Depending on body type, foreleg types will affect both melee damage and movement speed.
+
 [[Canine Paws]]
 
 [[Cloven Hooves]]
@@ -67,6 +75,8 @@ Each race has natural attributes that change how they interact with the world ar
 [[Talons]]
 
 ### Hindleg Types
+
+Depending on leg type, hindlegs may affect movement speed and jump height.
 
 [[Canine Paws]]
 
@@ -88,6 +98,8 @@ Each race has natural attributes that change how they interact with the world ar
 
 ### Horn Types
 
+Horns enable [[Telekinesis]] on species with a [[Thaumphatic System]], as well as provide damage and protection when using the [[Charge]] ability.
+
 [[Alicorn Horn]]
 
 [[Antlers]]
@@ -108,6 +120,8 @@ Each race has natural attributes that change how they interact with the world ar
 
 ### Wing Types
 
+Wings enable flight. The type of wing affects both weight and resistance to hazards.
+
 [[Feathered]]
 
 [[Waterproof]]
@@ -117,6 +131,8 @@ Each race has natural attributes that change how they interact with the world ar
 [[Insectoid]]
 
 ## Skin Types
+
+Skin type affects weight, cold and heat resistance, as well as resistances to hazards.
 
 [[Skin]]
 
