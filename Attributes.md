@@ -88,19 +88,19 @@ Each race has natural attributes that change how they interact with the world ar
 
 ### Horn Types
 
-[[Alicorn]]
+[[Alicorn Horn]]
 
 [[Antlers]]
 
-[[Bovine]]
+[[Bovine Horn]]
 
-[[Ram]]
+[[Ram Horn]]
 
-[[Razor]]
+[[Razor Horn]]
 
-[[Rhino]]
+[[Rhino Horn]]
 
-[[Unicorn]]
+[[Unicorn Horn]]
 
 [[Unicorn Antler]]
 
