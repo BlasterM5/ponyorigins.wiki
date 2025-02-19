@@ -1,5 +1,7 @@
-Most clawed creatures have this foot type.
+Weight: +1
 
-Talons do 4 damage (2 hearts) when unarmed.
+Melee Damage: +4 damage
 
-For quadrupeds with talons, this only occurs when wearing no boots.
+Leg Ice Slipperiness: -10 percent when barefoot
+
+Thin, light limbs that end with long, sharp talons. Commonly seen on avian species, due to their light weight.
