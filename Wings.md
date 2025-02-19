@@ -1,0 +1,1 @@
+Arms are wings. Not used on any Pony Origins, but available for modding.
