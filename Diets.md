@@ -14,4 +14,4 @@ Omnivore (vanilla)
 
 [[Lithovore]]
 
-[[Emotivore]]
+[[Amorevore]]
