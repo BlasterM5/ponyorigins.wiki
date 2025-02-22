@@ -1,4 +1,4 @@
-Weight: +0
+Weight: +1
 
 A wing type exclusive to Changelings and Changedlings, Insectoid Wings are made of a thin layer of exoskeleton, which, despite their delicate appearance, are able to withstand quite a beating and heal reasonably fast.
 
