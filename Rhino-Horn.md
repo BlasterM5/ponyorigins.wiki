@@ -1,6 +1,6 @@
 Weight: +3
 
-Helmet Armor Toughness: +1
+Helmet Armor Hardness: +1
 
 Damage Dealt when Charging at soft targets: 10 Damage
 
