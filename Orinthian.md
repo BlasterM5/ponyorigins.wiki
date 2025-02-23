@@ -1,10 +1,18 @@
-Orinthians are an easy race to play in Pony Origins.
+Weight: 14
 
-Orinthians are flightless anthropomorphic birds. They come with [[Talons]], which greatly increases their unarmed attack strength.
+Diet: [[Omnivore]]
 
-As their bodies still retain the hollow bone structures, Orinthians start with 9 hearts.
+Body Type: [[Light]] [[Biped]]
 
-They also retain the ability to naturally feather fall to the ground, negating fall damage.
+Skin Type: [[Feathers]]
+
+Limbs: [[Talons]]
+
+Features: [[Featherweight]]
+
+Secondary Talents: Stamina Talents
+
+Orinthians are an easy species to play in Pony Origins.
 
 ### Gameplay Strategy
 
