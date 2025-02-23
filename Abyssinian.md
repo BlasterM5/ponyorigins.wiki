@@ -1,14 +1,18 @@
-Abyssinians are cats, a versatile race to play in Pony Origins.
+Weight: 18
 
-Abyssinians are [[Carnivore]]s, meaning they require meat in their diet.
+Diet: [[Carnivore]]
 
-Abyssinians trade bulk for flexibility, and thus start with 9 hearts.
+Body Type: [[Light]] [[Biped]]
 
-Abyssinians are able to land from any height without harm, can leap further when sprinting, and their appearance scares away creepers.
+Skin Type: [[Fur]]
 
-Abyssinians also have [[Night Vision]], making nightly hunting and mining activities easier.
+Limbs: [[Feline Paws]]
 
-Abyssinians can use their sharp claws to [[Wall Climb]], allowing them access to areas normally impassable.
+Features: [[Acrobatics]], [[Catlike Appearance]], [[Night Vision]], [[Wall Climb]]
+
+Secondary Talents: Stamina Talents
+
+Abyssinians are cats, a versatile species to play in Pony Origins.
 
 ### Gameplay Strategy
 
