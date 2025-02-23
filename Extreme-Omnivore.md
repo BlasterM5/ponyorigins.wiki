@@ -1,3 +1,5 @@
+Weight: +4
+
 Extreme Omnivores seem to be able to eat anything.
 
 This diet combines the foliage-eating ability of [[Herbivore]] without the danger of getting sick on meat.
