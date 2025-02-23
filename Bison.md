@@ -14,4 +14,4 @@ Features: [[Rideable]]
 
 Secondary Talent: Stamina Talents
 
-A mundane native of Midwest Equestria. Bison have existed on this land since before the ponies arrived.
+A mundane native of Midwest Equestria. Bison have lived on this land since long before the ponies arrived.
