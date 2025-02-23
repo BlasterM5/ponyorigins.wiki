@@ -4,7 +4,7 @@ Thestrals are a fructivorous quadrupedal creature, meaning they move faster than
 
 Quadrupeds use 25 percent more stamina than the default player, but can always choose to take the [[Runner]] Talent, which negates this.
 
-Thestrals have [[Membraneous Wings]], and thus, access to the [[Flight]] ability, which gives them unparalleled mobility, especially as they don't get waterlogged.
+Thestrals have [[Membrane Wings]], and thus, access to the [[Flight]] ability, which gives them unparalleled mobility, especially as they don't get waterlogged.
 
 As Thestrals are hooved, they gain extra knockback when melee attacking unarmed and barefoot.
 
