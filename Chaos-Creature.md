@@ -2,9 +2,7 @@ Weight: Yes
 
 Diet: Yes
 
-Health: Yes
-
-Type: Yes
+Body Type: Yes
 
 Limbs: Yes
 
@@ -12,7 +10,7 @@ Features: Yes
 
 Primary Talent: Yes
 
-Secondary Talent: Yes
+Secondary Talents: Yes
 
 Chaos Creatures do not conform to standards - their traits and abilities are completely random every time they appear (set, join, or respawn), and may include features not used on any other creature.
 
