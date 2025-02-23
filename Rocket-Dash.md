@@ -1,4 +1,4 @@
-A Talent unique to Pegasi and Thestrals, Shooting Star is what happens when you apply all your Energy into thrust.
+A Talent unique to Pegasi and Thestrals, Rocket Dash is what happens when you apply all your Energy into thrust.
 
 While flying, hold the power key to launch forward at a dangerously high rate of speed, using 2 energy every tick!
 
