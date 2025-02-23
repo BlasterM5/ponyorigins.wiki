@@ -1,16 +1,24 @@
+Weight: 31
+
+Diet: [[Graze]] [[Herbivore]]
+
+Body Type: [[Light]] [[Quadruped]]
+
+Skin Type: [[Hair]]
+
+Wing Type: [[Feathered Wings]]
+
+Limbs: [[Hooves]]
+
+Features: [[Pony]], [[Rideable]], [[Thaumphatic System]]
+
+Primary Talent: [[Flight]]
+
+Secondary Talents: Stamina Talents + Pony Talents
+
 Pegasi are a very powerful and versatile race to start with in Pony Origins.
 
-Like all ponies, Pegasi are an herbivorous quadrupedal creature, meaning they move faster than the default player when both main and offhand are empty, move the same speed when holding an item in either main or offhand, but move slower when both main and offhand are holding items, and can only safely eat non-meat foods. They can also be ridden by other players.
-
-Quadrupeds use 25 percent more stamina than the default player, but can always choose to take the [[Runner]] Talent, which negates this.
-
-Pegasi have wings, and thus, access to the [[Flight]] ability, which gives them unparalleled mobility.
-
-As Pegasi are hooved, they gain extra knockback when melee attacking unarmed and barefoot.
-
-Pegasi have only 9 Hearts, as their bodies are lighter and more frail than other pony body types.
-
-Pegasi have the option of the unique Talent [[Shooting Star]], a powerful and dangerous charge attack!
+Pegasi have the option of the unique Talent [[Rocket Dash]], a powerful and dangerous charge attack!
 
 ### Gameplay Strategy
 
