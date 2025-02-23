@@ -1,16 +1,22 @@
-Grffons are a powerful and versatile race to start with in Pony Origins.
+Weight: 26
 
-Griffons are a carniverous quadrupedal creature, meaning they move faster than the default player when both main and offhand are empty, move the same speed when holding an item in either main or offhand, but move slower when both main and offhand are holding items, and need to eat meat to stay healthy. They can also be ridden by other players.
+Diet: [[Carnivore]]
 
-Quadrupeds use 25 percent more stamina than the default player, but can always choose to take the [[Runner]] Talent, which negates this.
+Body Type: [[Base]] [[Quadruped]]
 
-Griffons have wings, and thus, access to the [[Flight]] ability, which gives them unparalleled mobility.
+Skin Type: [[Fur]]
 
-A Griffon's front legs have talons like an eagle, providing a large boost in unarmed attack strength unless wearing boots.
+Wing Type: [[Feathered]]
 
-The catlike appearance of the Griffon scares creepers, and they will avoid an encounter if possible.
+Limbs: [[Talons]], [[Feline Paws]]
 
-Griffons can select from a limited pool of stamina Talents.
+Features: [[Rideable]], [[Catlike Appearance]]
+
+Primary Talent: [[Flight]]
+
+Secondary Talents: Stamina Talents
+
+Griffons are a powerful and versatile race to start with in Pony Origins.
 
 ### Gameplay Strategy
 
