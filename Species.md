@@ -8,9 +8,9 @@ The following species are part of Pony Origins:
 
 [[Human]]
 
-[[Diamond Dog]]
-
 [[Minotaur]]
+
+[[Diamond Dog]]
 
 [[Orinthian]]
 
