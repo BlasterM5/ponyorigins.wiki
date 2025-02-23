@@ -6,7 +6,7 @@ Body Type: [[Light]] [[Quadruped]]
 
 Skin Type: [[Hair]]
 
-Wing Type: [[Feathered Wings]]
+Wing Type: [[Feathered]]
 
 Limbs: [[Hooves]]
 
