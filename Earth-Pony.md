@@ -14,7 +14,7 @@ Primary Talent: [[Flora]]
 
 Secondary Talents: Stamina Talents + Pony Talents
 
-Earth Ponies are an easy and sturdy race to start out in Pony Origins.
+Earth Ponies are an easy and sturdy species to start out in Pony Origins.
 
 Unique to Earth Ponies is a more powerful version of [[Flora]], which consumes half the energy per use than the universal version.
 
