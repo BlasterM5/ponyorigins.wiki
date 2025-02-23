@@ -6,7 +6,7 @@ Body Type: [[Heavy]] [[Quadruped]]
 
 Skin Type: [[Fur]]
 
-Horn Type: [[Bovine]]
+Horn Type: [[Bovine Horn]]
 
 Limb Type: [[Cloven Hooves]]
 
