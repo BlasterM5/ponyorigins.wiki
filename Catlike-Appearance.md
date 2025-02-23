@@ -1,0 +1,1 @@
+A vanilla Origins power. Creepers are scared of you, and will not attack unless attacked first.
