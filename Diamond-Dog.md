@@ -1,12 +1,18 @@
-Diamond Dogs are an advanced, but relatively easy race to play in Pony Origins.
+Weight: 36
 
-Diamond Dogs are carnivorous, requiring meat in their diet to stay healthy.
+Diet: [[Carnivore]]
 
-Diamond Dogs have [[Night Vision]], which helps them see in their mountian homes and mines.
+Body Type: [[Base]] [[Biped]]
 
-Diamond Dogs have a set of strong claws, that let them [[Dig]] through natural stone, dirt, and so on quickly, as well as deal 4x the normal unarmed damage in a fight.
+Skin Type: [[Fur]]
 
-Diamond Dogs can choose from a limited set of stamina-based Talents.
+Limbs: [[Diggers]], [[Canine Paws]]
+
+Features: [[Night Vision]]
+
+Secondary Talents: Stamina Talents
+
+Diamond Dogs are an advanced, but relatively easy species to play in Pony Origins.
 
 ### Gameplay Strategy
 
