@@ -1,16 +1,20 @@
+Weight: 31
+
+Diet: [[Pescavore]]
+
+Body Type (Land): [[Base]] [[Quadruped]]
+
+Skin Type (Land): [[Hair]]
+
+Limbs (Land): [[Hooves]]
+
+Features: [[Pony]], [[Rideable]], [[Thaumphatic System]], [[Waterborn]]
+
+Secondary Talents: Stamina Talents + Pony Talents
+
 Seaponies are a very unique creature in Pony Origins.
 
-When on land, Seaponies are a pescavorous quadrupedal creature, meaning they move faster than the default player when both main and offhand are empty, move the same speed when holding an item in either main or offhand, but move slower when both main and offhand are holding items, and can safely eat fish-based meats, but may get sick eating non-seafood meat. They can also be ridden by other players.
-
-Quadrupeds use 25 percent more stamina than the default player, but can always choose to take the [[Runner]] Talent, which negates this.
-
-As Seaponies on land are hooved, they gain extra knockback when melee attacking unarmed and barefoot.
-
 When in the water, Seaponies can see further, swim faster, and mine quicker, as well as breathe water.
-
-Unique to Seaponies, they have [[Waterborn]], which grants the above traits.
-
-Seaponies have access to the pony set of Talents.
 
 ### Gameplay Strategy
 
