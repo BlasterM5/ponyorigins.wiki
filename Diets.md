@@ -6,7 +6,7 @@ Each creature has a digestive system designed for the environment they live in.
 
 [[Herbivore]]
 
-[[Fructivore]]
+[[Frugivore]]
 
 [[Pescavore]]
 
