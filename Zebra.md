@@ -1,16 +1,20 @@
+Weight: 44
+
+Diet: [[Graze]] [[Herbivore]]
+
+Body Type: [[Heavy]] [[Quadruped]]
+
+Skin Type: [[Hair]]
+
+Limbs: [[Hooves]]
+
+Features: [[Pony]], [[Rideable]], [[Thaumphatic System]]
+
+Primary Talent: [[Dust User]]
+
+Secondary Talents: Stamina Talents + Pony Talents
+
 Zebras are an alternate choice to the Earth Pony in Pony Origins.
-
-Like all ponies, Zebras are an herbivorous quadrupedal creature, meaning they move faster than the default player when both main and offhand are empty, move the same speed when holding an item in either main or offhand, but move slower when both main and offhand are holding items, and can only safely eat non-meat foods. They can also be ridden by other players.
-
-Quadrupeds use 25 percent more stamina than the default player, but can always choose to take the [[Runner]] Talent, which negates this.
-
-As Zebras are hooved, they gain extra knockback when melee attacking unarmed and barefoot.
-
-Zebras are very sturdy, naturally sitting at 12 hearts of health.
-
-Unique to Zebras, they trade Flora for [[Dust User]], which allows them to blow energy on certain dusts to use offensively.
-
-Zebras have access to the pony set of energy-based Talents.
 
 ### Gameplay Strategy
 
