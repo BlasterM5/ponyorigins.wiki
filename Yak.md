@@ -1,14 +1,22 @@
+Weight: 48
+
+Diet: [[Graze]] [[Herbivore]]
+
+Body Type: [[Heavy]] [[Quadruped]]
+
+Skin Type: [[Arctic Fur]]
+
+Horn Type: [[Bovine Horn]]
+
+Limb Type: [[Cloven Hooves]]
+
+Features: [[Rideable]]
+
+Primary Talent: [[YAK SMASH]]
+
+Secondary Talent: Stamina Talents
+
 Yaks are strong, winter-hardened creatures in Pony Origins.
-
-Yaks are an herbivorous quadrupedal creature, meaning they move faster than the default player when both main and offhand are empty, move the same speed when holding an item in either main or offhand, but move slower when both main and offhand are holding items, and can only safely eat non-meat foods. They can also be ridden by other players.
-
-Quadrupeds use 25 percent more stamina than the default player, but can always choose to take the [[Runner]] Talent, which negates this.
-
-As Yaks are hooved, they gain extra knockback when melee attacking unarmed and barefoot.
-
-Yaks are very sturdy, naturally sitting at 12 hearts of health.
-
-Unique to Yaks, they have [[Cold Immunity]], which prevents them from ever receiving freezing damage, and the [[YAK SMASH]] moveset, the most powerful windup punch attack in Pony Origins!
 
 Yaks only have access to stamina-based passive Talents.
 
