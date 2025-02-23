@@ -24,33 +24,33 @@ The following species are part of Pony Origins:
 
 [[Pegasus]]
 
-[[Bison]]
-
 [[Goat]]
-
-[[Seapony]]
-
-[[Yak]]
 
 [[Zebra]]
 
+[[Bison]]
+
+[[Yak]]
+
+[[Seapony]]
+
 [[Deer]]
+
+[[Umbrum]]
 
 [[Kirin]]
 
-[[Umbrum]]
+[[Thestral]]
 
 [[Griffon]]
 
 [[Hippogriff]]
 
-[[Thestral]]
+[[Dragon]]
 
 [[Changeling]]
 
 [[Changedling]]
-
-[[Dragon]]
 
 [[Alicorn]]
 
