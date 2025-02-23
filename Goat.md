@@ -1,12 +1,20 @@
+Weight: 32
+
+Diet: [[Graze]] [[Herbivore]]
+
+Body Type: [[Light]] [[Quadruped]]
+
+Horn Type: [[Ram Horn]]
+
+Limb Type: [[Cloven Hooves]]
+
+Features: [[Rideable]], [[Wall Climb]]
+
+Primary Talent: [[Charge]]
+
+Secondary Talents: Stamina Talents
+
 Goats are a versatile race in Pony Origins - they make up for their lighter bodies by having the ability to [[Wall Climb]] and [[Charge]] at opponents.
-
-Goats are a quadrupedal herbivore creature, meaning they move faster than the default player when both main and offhand are empty, move the same speed when holding an item in either main or offhand, but move slower when both main and offhand are holding items. They can also be ridden by other players.
-
-Quadrupeds use 25 percent more stamina than the default player, but can always choose to take the [[Runner]] Talent, which negates this.
-
-As Goats are hooved, they gain extra knockback when melee attacking unarmed and barefoot.
-
-Goats have the [[Wall Climb]] ability, which lets them get up otherwise impassably steep surfaces with ease.
 
 Goats have access to a limited set of stamina-based Talents.
 
