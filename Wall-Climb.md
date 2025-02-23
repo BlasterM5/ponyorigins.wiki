@@ -8,4 +8,4 @@ This ability is completely automatic. To enable wall climbing, the following mus
 
 3: Food level at or above 2 shanks
 
-Climb walls as if they are ladders when by moving into them. This ability takes 0.05 stamina per second when active.
+Climb walls as if they are ladders by moving into them. This ability takes 0.05 stamina per second when active.
