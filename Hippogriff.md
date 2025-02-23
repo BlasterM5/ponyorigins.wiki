@@ -1,16 +1,24 @@
+Weight: 28
+
+Diet: [[Pescavore]]
+
+Body Type: [[Base]] [[Quadruped]]
+
+Skin Type: [[Hair]]
+
+Wing Type: [[Waterproof Feathers]]
+
+Limbs: [[Talons]], [[Hooves]]
+
+Features: [[Rideable]]
+
+Primary Talent: [[Flight]]
+
+Secondary Talents: Stamina Talents
+
 Hippogriffs are an advanced, versatile race to start with in Pony Origins.
 
-Hippogriffs are pescavoran quadrupedal creature, meaning they move faster than the default player when both main and offhand are empty, move the same speed when holding an item in either main or offhand, but move slower when both main and offhand are holding items, and need fish in their diet. They can also be ridden by other players.
-
-Quadrupeds use 25 percent more stamina than the default player, but can always choose to take the [[Runner]] Talent, which negates this.
-
-Hippogriffs have [[Waterproof Wings]], and thus, access to the [[Flight]] ability, which gives them unparalleled mobility, and immunity from getting waterlogged.
-
-As Hippogriffs have talons up front, they can strike unarmed for far greater damage when they're not wearing boots.
-
-Hippogriffs have the option of the unique Talent [[Waterborn]], which gives them the origin of Hippogriff-Seapony, able to change betweeen either race upon entering or leaving the water.
-
-Hippogriffs otherwise have access to a limited pool of stamina Talents.
+Hippogriffs have the option of the unique Talent [[Waterborn]], which gives them the origin of Hippogriff-Seapony, transforming betweeen either species upon entering or leaving the water.
 
 ### Gameplay Strategy
 
