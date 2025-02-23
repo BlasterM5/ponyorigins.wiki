@@ -1,16 +1,28 @@
-Alicorns are the final evolution of pony, a powerful race in Pony Origins only unlockable by completing five Advancement trees.
+Weight: 43
 
-Like all ponies, Alicorns are herbivorous quadrupeds. They move 25 percent faster on the ground, for 25 percent more overall exhaustion. They can eat vegetation directly, but may get sick if eating something with meat in it. Thanks to their [[Telekinesis]], Alicorns are unhindered by holding items.
+Diet: [[Graze]] [[Herbivore]]
 
-Like Earth Ponies, Alicorns are stronger than the average pony, starting with 11 hearts.
+Body Type: [[Dense]] [[Quadruped]]
 
-Like Pegasi, Alicorns have wings, granting them [[Flight]].
+Skin Type: [[Hair]]
 
-Like Unicorns, Alicorns have a horn, giving them command of [[Telekinesis]] and the ability to choose a Talent from the entire spectrum of pony Talents.
+Horn Type: [[Alicorn Horn]]
 
-In addition, Alicorns gain access to a list of more powerful versions of the same Talents, some of which are exclusive Alicorn Talents.
+Wing Type: [[Feathered]]
 
-To become Alicorn, one must achieve Mastery with all three base pony races - [[Earth Pony]], [[Unicorn]], and [[Pegasus]]. Once EUP Mastery is achieved, the player must be the first on a server to complete a hard advancement on the Advancements tree. This will record a special Advancement as complete, and ascension to Alicorn will complete.
+Limbs: [[Hooves]]
+
+Features: [[Pony]], [[Rideable]], [[Thaumphatic System]], [[Telekinesis]]
+
+Primary Talent: [[Flight]]
+
+Secondary Talents: Stamina Talents, Pony Talents, Alicorn Talents, Energy Talents, Elemental Talents
+
+Alicorns are the final evolution of pony, a powerful species in Pony Origins only unlockable by completing five Advancement trees.
+
+Alicorns gain access to a set of more powerful versions of several Talents, some of which are exclusive Alicorn Talents.
+
+To become Alicorn, one must achieve Mastery with all three base pony races - [[Earth Pony]], [[Unicorn]], and [[Pegasus]]. Once EUP Mastery is achieved, the player must be the first pony on a server to complete a hard advancement on the Advancements tree. This will record a special Advancement as complete, and ascension to Alicorn will occur.
 
 ### Gameplay Strategy
 
