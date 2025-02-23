@@ -1,4 +1,4 @@
-Goats are a versatile race in Pony Origins - they make up for their lighter bodies by having the ability to[[Wall Climb]] and [[Charge]] at opponents.
+Goats are a versatile race in Pony Origins - they make up for their lighter bodies by having the ability to [[Wall Climb]] and [[Charge]] at opponents.
 
 Goats are a quadrupedal herbivore creature, meaning they move faster than the default player when both main and offhand are empty, move the same speed when holding an item in either main or offhand, but move slower when both main and offhand are holding items. They can also be ridden by other players.
 
