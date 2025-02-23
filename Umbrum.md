@@ -1,14 +1,22 @@
+Weight: 34
+
+Diet: [[Omnivore]]
+
+Body Type: [[Base]] [[Quadruped]]
+
+Skin Type: [[Hair]]
+
+Horn Type: [[Razor Horn]]
+
+Limbs: [[Hooves]]
+
+Features: [[Rideable]], [[Thaumphatic System]], [[Telekinesis]], [[Night Vision]], [[Shadow Strength]]
+
+Primary Talent: [[Shadow Walk]]
+
+Secondary Talents: Stamina Talents + Energy Talents + Elemental Talents
+
 Umbrum are an advanced race, but still easy to start with in Pony Origins.
-
-While they aren't ponies at all, Umbrum count as quadrupedal creatures, meaning they move faster than the default player. They can also be ridden by other players.
-
-Umbrum have [[Telekinesis]], which increases block reach if energy is not 0, and completely eliminates the speed debuff from holding items.
-
-Quadrupeds use 25 percent more stamina than the default player, but can always choose to take the [[Runner]] Talent, which negates this.
-
-As Umbrum are hooved, they gain extra knockback when melee attacking unarmed and barefoot.
-
-Umbrum have [[Night Vision]], which makes exploring dark places trivial.
 
 Unique to Umbrum are the abilities [[Shadow Walk]] and [[Shadow Strength]]. Shadow Walk allows the Umbrum to become an intangible shadow, flying through creatures and blocks with ease as long as it isn't too bright, while Shadow Strength increases attack and defense in the dark, but _reduces_ attack and defense in bright light.
 
