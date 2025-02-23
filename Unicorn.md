@@ -1,4 +1,4 @@
-Weight: 44
+Weight: 35
 
 Diet: [[Graze]] [[Herbivore]]
 
