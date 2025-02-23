@@ -18,4 +18,4 @@ Secondary Talents: Stamina Talents + Energy Talents + Elemental Talents
 
 ## Lore Niblets
 
-Deer are rarely seen outside the forests of Equestria. Another native to the land, Deer are naturally attuned to nature, and so have little incentive to leave the wild forests of Equestria and enter pony civilization.
+Deer are rarely seen outside the forests of Equestria. Another native to the land, Deer are naturally attuned to nature, and so have little incentive to leave their homes.
