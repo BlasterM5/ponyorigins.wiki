@@ -1,8 +1,8 @@
 Each creature has a digestive system designed for the environment they live in.
 
-Omnivore (vanilla)
+[[Omnivore]]
 
-[[Goat's Diet]]
+[[Extreme Omnivore]]
 
 [[Herbivore]]
 
