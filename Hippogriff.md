@@ -6,7 +6,7 @@ Body Type: [[Base]] [[Quadruped]]
 
 Skin Type: [[Hair]]
 
-Wing Type: [[Waterproof Feathers]]
+Wing Type: [[Waterproof]]
 
 Limbs: [[Talons]], [[Hooves]]
 
