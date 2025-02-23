@@ -165,3 +165,5 @@ Skin type affects weight, cold and heat resistance, as well as resistances to ha
 [[Telekinesis]]
 
 [[Thaumphatic System]]
+
+[[Versatile]]
