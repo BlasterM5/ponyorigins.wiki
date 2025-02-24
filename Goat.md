@@ -14,7 +14,7 @@ Primary Talent: [[Charge]]
 
 Secondary Talents: Stamina Talents
 
-Goats are a versatile race in Pony Origins - they make up for their lighter bodies by having the ability to [[Wall Climb]] and [[Charge]] at opponents.
+Goats are a versatile species in Pony Origins - they make up for their lighter bodies by having the ability to [[Wall Climb]] and [[Charge]] at opponents.
 
 Goats have access to a limited set of stamina-based Talents.
 
