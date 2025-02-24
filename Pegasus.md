@@ -16,7 +16,7 @@ Primary Talent: [[Flight]]
 
 Secondary Talents: Stamina Talents + Pony Talents
 
-Pegasi are a very powerful and versatile race to start with in Pony Origins.
+Pegasi are a very powerful and versatile species to start with in Pony Origins.
 
 Pegasi have the option of the unique Talent [[Rocket Dash]], a powerful and dangerous charge attack!
 
