@@ -18,7 +18,7 @@ When in the water, Seaponies can see further, swim faster, and mine quicker, as 
 
 ### Gameplay Strategy
 
-Seaponies are an advanced race to play as. Because your diet requires seafood, it is important to start a kelp farm and hunt down fish, as fish satisfies better, and non-seafood will provide less satisfaction. Use water to your advantage, as your swimming speed allows for very fast travel up rivers and across seas, and lets you explore underwater caverns with ease.
+Seaponies are an advanced species to play as. Because your diet requires seafood, it is important to start a kelp farm and hunt down fish, as fish satisfies better, and non-seafood will provide less satisfaction. Use water to your advantage, as your swimming speed allows for very fast travel up rivers and across seas, and lets you explore underwater caverns with ease.
 
 ### Notes and Lore Niblets
 
