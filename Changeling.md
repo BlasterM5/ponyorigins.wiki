@@ -18,7 +18,7 @@ Primary Talent: [[Flight]]
 
 Secondary Talents: Stamina Talents, Energy Talents
 
-Changelings are an advanced, difficult race to play in Pony Origins, especially in a Single Player world.
+Changelings are an advanced, difficult species to play in Pony Origins, especially in a Single Player world.
 
 Changelings have access to a unique Talent, [[Web Shot]]. A Changeling can eat food to build up silk, which is used to shoot a web. The web will tangle up the target it hits, preventing them from escaping long enough to allow the Changeling to quickly close in and feed for sustenance. Changelings, otherwise, have a limited set of energy-based Talents they can choose from.
 
