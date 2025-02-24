@@ -16,9 +16,9 @@ Primary Talent: [[Flight]]
 
 Secondary Talents: Stamina Talents
 
-Hippogriffs are an advanced, versatile race to start with in Pony Origins.
+Hippogriffs are an advanced, versatile species to start with in Pony Origins.
 
-Hippogriffs have the option of the unique Talent [[Waterborn]], which gives them the origin of Hippogriff-Seapony, transforming betweeen either species upon entering or leaving the water.
+Hippogriffs have the option of the unique Talent [[Waterborn]], which gives them the origin of Hippogriff-Seapony, transforming between either species upon entering or leaving the water.
 
 ### Gameplay Strategy
 
