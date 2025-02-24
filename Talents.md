@@ -20,13 +20,15 @@ These talents are always active, providing a buff to specific attributes in exch
 
 ## Active Talents
 
-These talents are active abilities, activated by the hold and release of the appropriate button. Different races support different talents.
+These talents are active abilities, activated by the hold and release of the appropriate button. Different species support different talents.
 
 [[Barrier]]
 
 [[Blank Flank]]
 
 [[Celestia Custodio]]
+
+[[Charge]]
 
 [[Fireball]]
 
@@ -44,9 +46,9 @@ These talents are active abilities, activated by the hold and release of the app
 
 [[Manespace]]
 
-[[Shock Ray]]
+[[Rocket Dash]
 
-[[Shooting Star]]
+[[Shock Ray]]
 
 [[Solis Irae]]
 
