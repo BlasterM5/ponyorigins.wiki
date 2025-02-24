@@ -16,7 +16,7 @@ Primary Talent: [[Nirik]]
 
 Secondary Talents: Stamina Talents + Energy Talents + Elemental Talents
 
-Kirin are a very powerful and versatile race to start with in Pony Origins.
+Kirin are a very powerful and versatile species to start with in Pony Origins.
 
 Unique to Kirin is the [[Nirik]] ability, a terrifying, burning form activated by a Kirin's rage. Rage builds up as damage is taken, and when activated, or when it reaches its limit, the Kirin lights on fire, lights the ground on fire every 2 seconds, lights on fire what it punches, and throws fireballs when attacking unarmed, while also gaining immunity to heat damage. The effect remains until all the Rage is gone, or the Nirik jumps in water.
 
