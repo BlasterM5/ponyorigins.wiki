@@ -16,7 +16,7 @@ Primary Talent: [[Shadow Walk]]
 
 Secondary Talents: Stamina Talents + Energy Talents + Elemental Talents
 
-Umbrum are an advanced race, but still easy to start with in Pony Origins.
+Umbrum are an advanced species, but still easy to start with in Pony Origins.
 
 Unique to Umbrum are the abilities [[Shadow Walk]] and [[Shadow Strength]]. Shadow Walk allows the Umbrum to become an intangible shadow, flying through creatures and blocks with ease as long as it isn't too bright, while Shadow Strength increases attack and defense in the dark, but _reduces_ attack and defense in bright light.
 
