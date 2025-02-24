@@ -16,7 +16,7 @@ Primary Talent: [[Flight]]
 
 Secondary Talents: Stamina Talents
 
-Griffons are a powerful and versatile race to start with in Pony Origins.
+Griffons are a powerful and versatile species to start with in Pony Origins.
 
 ### Gameplay Strategy
 
