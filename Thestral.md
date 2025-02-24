@@ -16,7 +16,7 @@ Primary Talent: [[Flight]]
 
 Secondary Talents: Stamina Talents + Pony Talents
 
-Thestrals are a very powerful and versatile race to start with in Pony Origins.
+Thestrals are a very powerful and versatile species to start with in Pony Origins.
 
 ### Gameplay Strategy
 
