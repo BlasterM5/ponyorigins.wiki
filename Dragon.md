@@ -18,7 +18,7 @@ Primary Talents: [[Flight]], [[Flamethrower]]
 
 Secondary Talent: Stamina Talents
 
-Dragons are an advanced race with a difficult start but a very strong midgame in Pony Origins.
+Dragons are an advanced species with a difficult start but a very strong midgame in Pony Origins.
 
 Dragons have a more powerful version of [[Flamethrower]] as a built-in ability. This uses both heat and air to fire a long beam of fire, which goes twice further and deals twice the damage of the Unicorn variant.
 
@@ -28,4 +28,4 @@ Dragons will starve in the early game if you're not quick and decisive about you
 
 ### Notes and Lore Niblets
 
-Dragons come from a continent outside Equestria, where the Griffons and Kirin come from. They are natural anarchists, preferring to do their own thing regardless of the feelings of others. They often see small creatures such as ponies as insignificant, their immense strength fortifying their belief that they are the apex creature. Dragons are said to horde gemstones, and that the larger the hoard, the larger the dragon, but for gameplay reasons, this is mainly a myth, as the real reason is, Dragons prefer to not have to go cave diving every time they're hungry. Thus, a tentative trade agreement exists between Dragons and other races, whereby Dragons get paid in gems for their services.
+Dragons come from a continent outside Equestria, where the Griffons and Kirin come from. They are natural anarchists, preferring to do their own thing regardless of the feelings of others. They often see small creatures such as ponies as insignificant, their immense strength fortifying their belief that they are the apex creature. Dragons are said to horde gemstones, and that the larger the hoard, the larger the dragon, but for gameplay reasons, this is mainly a myth, as the real reason is, Dragons prefer to not have to go cave diving every time they're hungry. Thus, a tentative trade agreement exists between Dragons and other species, whereby Dragons get paid in gems for their services.
