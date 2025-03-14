@@ -46,7 +46,7 @@ These talents are active abilities, activated by the hold and release of the app
 
 [[Manespace]]
 
-[[Rocket Dash]
+[[Rocket Dash]]
 
 [[Shock Ray]]
 
