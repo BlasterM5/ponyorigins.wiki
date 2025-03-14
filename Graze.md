@@ -1,1 +1,1 @@
-This feature enables eating in-world vegetation such as leaves, tall grass, and flowers, by walking up to the foliage and holding right-click with an empty mainhand.
+This feature enables eating in-world vegetation such as leaves, tall grass, and flowers, by walking up to the foliage and holding Use (right-click) with an empty mainhand.
