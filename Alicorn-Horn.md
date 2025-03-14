@@ -1,6 +1,6 @@
 Weight: +2
 
-Attack Damage when Charging: 20 Damage armor piercing
+Attack Damage when Charging: 20 Armor-Piercing Damage
 
 Recoil Damage when Charging at soft targets: 4 Damage
 
