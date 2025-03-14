@@ -19,6 +19,7 @@ Primary Talent: [[Flight]]
 Secondary Talents: Stamina Talents, Energy Talents, Elemental Talents
 
 Changedlings are the final evolution of Changelings in Pony Origins, requiring completion of an Advancement tree to achieve.
+Once the Advancement is achieved, the Changeling will become a Changedling, and Changedling will be available when changing Origins. Beware, choosing Changeling again after achieving Changedling will reset the Advancement and require achieving it again to become a Changedling.
 
 Changedlings have access to a unique Talent, [[Web Shot]]. A Changedling can eat food to build up silk, which is used to shoot a web. The web will tangle up the target it hits, preventing them from escaping long enough to allow the Changedling to escape the danger. Changedlings have an expanded roster of energy-based Talents they can choose from.
 
