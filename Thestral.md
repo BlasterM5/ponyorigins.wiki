@@ -4,7 +4,7 @@ Diet: [[Frugivore]]
 
 Body Type: [[Light]] [[Quadruped]]
 
-Skin Type: [[Hair]]
+Skin Type: [[Fur]]
 
 Wing Type: [[Membrane]]
 
