@@ -1,4 +1,4 @@
-Weight: 62
+Weight: 63
 
 Diet: [[Lithovore]]
 
