@@ -20,7 +20,7 @@ A lightweight alternative to Unicorn, Deer trade Versatility for Earth Pony's Fl
 
 ### Gameplay Strategy
 
-Deer play similar to both Earth Pony and Unicorn. Take full advantage of Graze and Flora to eat and grow food anywhere the grass grows. Avoid using Talents until a food source is secure. Beware, a lighter body takes less hits, so be extra careful in dangerous situations.
+Deer play similar to both Earth Pony and Unicorn. Take full advantage of Graze and Flora to eat and grow food anywhere the grass grows. Avoid using Talents until a food source is secure. Beware, a lighter body takes less hits, so be extra careful in dangerous situations. Be sure to practice hitting with wielded items and weapons, as Telekinesis adds extra reach.
 
 ### Notes and Lore Niblets
 
