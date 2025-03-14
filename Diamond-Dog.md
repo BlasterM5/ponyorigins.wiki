@@ -16,7 +16,7 @@ Diamond Dogs are an advanced, but relatively easy species to play in Pony Origin
 
 ### Gameplay Strategy
 
-Diamond Dogs are not much harder to play as versus vanilla. The first thing to do is scout out for an area that can be turned into a ranch, for food. Once that's done, gameplay continues as normal.
+Diamond Dogs are not much harder to play as versus vanilla, the big caveat being the carnivore diet. The first thing to do is scout out for an area that can be turned into a ranch, for food. Once that's done, gameplay continues as normal.
 
 ### Notes and Lore Niblets
 
