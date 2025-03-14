@@ -1,4 +1,4 @@
-Weight: +4
+Weight: +2
 
 Preferred Food: Fresh Fruits
 
