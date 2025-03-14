@@ -26,4 +26,4 @@ Hippogriffs function well in open areas, due to how flight works. Use it to scou
 
 ### Notes and Lore Niblets
 
-Hippogriffs come from a tall mountain island far south of Equestria. They are experts of the sea, as they live above and below the water. Their naval prowess is not to be underestimated, and their strength gives them a combat advantage over the flying pony species. However, hippogriffs are friendlier than other predator species, as they see Equestrians as their distant cousins, especially when they came to their rescue during the great war.
+Hippogriffs come from a tall mountain island far south of Equestria. They are experts of the sea, as they live above and below the water. Their naval prowess is not to be underestimated, and their strength gives them a combat advantage over the flying pony species. However, hippogriffs are friendlier than other predator species, as they see Equestrians as their distant cousins, especially when they came to their rescue during the Storm War.
