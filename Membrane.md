@@ -1,4 +1,4 @@
-Weight: +2
+Weight: +3
 
 The most striking difference between a Pegasus and a Thestral, as well as the wing type seen on Dragons, Membrane Wings lack feathers, and instead are made of a span of long finger bones with folds of skin stretching between them.
 
